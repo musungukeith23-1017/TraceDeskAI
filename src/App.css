@@ -468,3 +468,5 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+[class*="copilot"] svg, [class*="Copilot"] svg, [class*="aiconnect"] svg, [class*="AiChat"] svg { max-width: 48px !important; max-height: 48px !important; width: auto !important; height: auto !important; }
