@@ -468,8 +468,3 @@ body {
     grid-template-columns: 1fr;
   }
 }
-
-[class*="copilot"] svg, [class*="Copilot"] svg, [class*="aiconnect"] svg, [class*="AiChat"] svg { max-width: 48px !important; max-height: 48px !important; width: auto !important; height: auto !important; }
-
-/* Fallback cap for embedded widget SVGs */
-[class*="copilot"] svg, [class*="Copilot"] svg, [class*="aiconnect"] svg, [class*="AiChat"] svg, [class*="chat"] svg, [class*="Chat"] svg, [class*="panel"] svg, [class*="drawer"] svg, section svg, aside svg { max-width: 48px !important; max-height: 48px !important; width: auto !important; height: auto !important; }
